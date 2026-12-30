@@ -14,6 +14,17 @@ Since it's built around my own needs, I may not merge pull requests, especially 
 
 macOS 13 or later.
 
+## Install
+
+```zsh
+brew trust --cask fharper/tap/menubar-counter
+brew install fharper/tap/menubar-counter
+```
+
+Menubar Counter isn't notarized, so macOS blocks its first launch. To allow it, open System Settings > Privacy & Security and click Open Anyway.
+
+To build it from source instead, see [Build](#build).
+
 ## Build
 
 Building needs the Xcode Command Line Tools (`xcode-select --install`), for `swiftc`.
