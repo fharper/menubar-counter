@@ -1,5 +1,7 @@
 # Menubar Counter
 
+![Social card for Menubar Counter, with the text "A macOS menubar app that shows a number: click it to add one, right-click it to reset it or quit." Beside it, the app icon: a white +1 on an orange rounded square.](media/social-preview.png)
+
 A macOS menubar app that shows a number: click it to add one, right-click it to reset it or quit.
 
 ## Heads-up
